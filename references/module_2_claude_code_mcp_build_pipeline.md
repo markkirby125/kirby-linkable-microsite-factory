@@ -11,6 +11,7 @@
    - **`Cloudflare` MCP:** DNS, caching, and staging/edge security checks.
    - **Mandatory Pre-Install Security Gate:** Verify all three connectors via [`kirby-agent-security`](../../kirby-agent-security/SKILL.md) ([`00_dispatcher.md`](../../kirby-agent-security/references/00_dispatcher.md) §5 and [`module_2_autonomous_deployment_mcp_verification.md`](../../kirby-agent-security/references/module_2_autonomous_deployment_mcp_verification.md)) before enabling write tools.
 2. **Permission Escalation Discipline (`Ask` → `Auto`):** Start every new project in `"Ask"` permission mode so file mutations, DNS updates, local tool/software downloads (preventing unapproved headless-Playwright/binary installs as warned in `ULvVvU0fWj8`), and deployment commands require explicit human review; switch to `"Auto"` only after staging behavior and local QA scripts are proven. Never execute unattended production DNS changes.
+3. **Cross-Model Review Gate on the Edge Harness (`kb_get("dev.web.curated_video_directory")`):** On Astro/Next.js + Cloudflare Pages/Workers builds, lock project skills/hooks and enforce a cross-model review gate before shipping (**Opus writes / Codex or Grok reviews**) to catch SSR hydration leaks, broken metadata, or boilerplate regressions.
 
 ---
 

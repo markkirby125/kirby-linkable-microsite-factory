@@ -21,3 +21,12 @@
 2. **Overnight Headless Playwright Local-GPU Rendering (unverified candidate route, not active; mirroring the gate in [`kirby-coded-motion-studio` `06_local_applications.md`](../../kirby-coded-motion-studio/references/06_local_applications.md), it needs a dated verified entry before use):**
    - For high-craft interactive visual directories (`150+`-page product/3D showcase sites, single-source), once verified, run a local Python + headless Playwright browser script overnight harnessing the workstation's **local GPU** to capture deterministic 3D/DOM renders directly to local storage (respecting intellectual-property and copyright rules; never rip copyrighted third-party brand assets).
    - For local audio/video asset generation on the same workstation, route media rendering to [`kirby-coded-motion-studio`](../../kirby-coded-motion-studio/SKILL.md) ([`06_local_applications.md`](../../kirby-coded-motion-studio/references/06_local_applications.md)).
+3. **Curated Video Directory Cron & Enrichment Pipeline (`kb_get("dev.web.curated_video_directory")`):**
+   - Use **Firecrawl Alexandria** (mining human-recommended YouTube URLs from HN, Reddit, forums, and newsletters; stripping Shorts; pulling metadata + transcripts) paired with a **Cloudflare Workers Cron** trigger to refresh the static directory catalog at near-zero cost.
+   - Enrich every video page with `20–25w` BLUF capsules under Question-H2s, extracted `"tools to replicate"` lists, and below-player interactive widgets (calculators, checklists, tables), keeping **zero hero banners** so the video player, core takeaway, and CTA sit above the fold.
+
+---
+
+## 3.3 Cloudflare Worker AgentShield & Bot Tiering (`kb_get("dev.web.curated_video_directory")`)
+1. **Verified AI Crawler Markdown Delivery:** Configure a Cloudflare Worker (**AgentShield**) at the edge to serve clean `text/markdown` payloads plus `/llms.txt` directly to verified AI bots (`GPTBot`, `ClaudeBot`, `CCBot`) for fast, token-efficient extraction.
+2. **Unverified Scraper Gating:** Gate unverified bulk scrapers behind **Cloudflare Turnstile** challenges or `HTTP 429` rate limits without impeding search engine or verified AI retrieval crawlers.

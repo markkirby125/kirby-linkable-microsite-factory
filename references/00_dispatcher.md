@@ -10,15 +10,15 @@ This skill orchestrates the end-to-end creation and deployment of **server-side 
 
 ## When to Use
 - You are selecting either (a) a new `$4–$10` exact-match/niche registration or Wayback-vetted domain (`cheese.help` new `$4` sale model) or (b) a single-purpose free-utility domain (`audiototext.com` model) to build a standalone linkable resource or tool (Module 1).
-- You are building a fast microsite in local `Claude Code` desktop/terminal using `notes.md` continuity, `Chrome`/`Spaceship`/`Cloudflare` MCPs, and authentic non-boilerplate visual layouts (Module 2).
-- You need SSR HTML pages that remove reliance on deferred client-side rendering queues for `Googlebot`, `Screaming Frog`, `OAI-SearchBot`, and `PerplexityBot`, paired with daily cron scripts (Module 3); local-GPU 3D product graphics only after the Module 3 section 3.2 verification gate.
-- You aim to earn LLM citations and editorial links organically (directional, single-source case: `11` MSN backlinks) without buying links (Module 4).
+- You are building a fast microsite in local `Claude Code` desktop/terminal using `notes.md` continuity, `Chrome`/`Spaceship`/`Cloudflare` MCPs, cross-model review gates, and authentic non-boilerplate visual layouts (Module 2).
+- You need SSR HTML pages that remove reliance on deferred client-side rendering queues for `Googlebot`, `Screaming Frog`, `OAI-SearchBot`, and `PerplexityBot`, paired with daily cron / Firecrawl Alexandria + Cloudflare Workers Cron catalog refresh and Cloudflare Worker AgentShield delivery (Module 3); local-GPU 3D product graphics only after the Module 3 section 3.2 verification gate.
+- You aim to earn LLM citations and editorial links organically (directional, single-source case: `11` MSN backlinks), enforce anti-doorway rollout + display-ad bans, and layer non-intrusive monetization (BOFU tool hubs, sponsors/ego badges, `x402` HTTP 402 agent micro-fees, Pro SaaS, feeder satellites) without buying links (Module 4).
 
 ## When NOT to Use & Sibling Routing
 - DOM-native design systems using Paper.design MCP + Higgsfield -> route to [`kirby-ai-design-system`](../../kirby-ai-design-system/SKILL.md).
 - Next.js + React + shadcn/ui application engineering & UI verification -> route to [`kirby-anti-ai-ui-architect`](../../kirby-anti-ai-ui-architect/SKILL.md).
 - Local SMB `$100` Astro website scaffolding -> route to [`kirby-scrappy-local-launch`](../../kirby-scrappy-local-launch/SKILL.md).
-- Pre-install security verification of `Spaceship`, `Cloudflare`, and `Chrome` MCP connectors -> **MANDATORY** route to [`kirby-agent-security`](../../kirby-agent-security/SKILL.md) ([`00_dispatcher.md`](../../kirby-agent-security/references/00_dispatcher.md) §5 and [`module_2_autonomous_deployment_mcp_verification.md`](../../kirby-agent-security/references/module_2_autonomous_deployment_mcp_verification.md)).
+- Pre-install security verification of `Spaceship`, `Cloudflare`, and `Chrome` MCP connectors -> **MANDATORY** route to [`kirby-agent-security`](../../kirby-agent-security/SKILL.md) ([`00_dispatcher.md`](../../kirby-agent-security/references/00_dispatcher.md) §5 and Module 2 — Autonomous Deployment MCP Verification).
 - Proprietary data PR pitching, calculators on existing client sites, and disavow rules -> route to [`kirby-off-page-seo`](../../kirby-off-page-seo/SKILL.md) Module 28.
 - Satellite EMD PBN-risk rules, Wayback clean-history scrubbing, and FTC common-ownership rules -> route to [`kirby-seo-deployment`](../../kirby-seo-deployment/SKILL.md) Module 7 (§7.3, §7.10) and [`kirby-saas-syndicate`](../../kirby-saas-syndicate/SKILL.md).
 
@@ -26,3 +26,4 @@ This skill orchestrates the end-to-end creation and deployment of **server-side 
 - **Directional / Single-Source Tagging:** Case-study metrics (`SEO-TV.com` `21,180 → 213` keywords / `139` pages, `cheese.help` `$4` domain / `3,000–4,200` LLM citations / `11` MSN links, `audiototext.com` `~50 → 8,000` clicks/day) are single-source directional observations, not guarantees.
 - **UI Quality, Never Detection Evasion:** Typography, SVG, and anti-boilerplate layout rules (avoid em-dash overuse in UI copy, no uniform pill grids, authentic photography/licensed logos) are strictly enforced for **editorial craftsmanship and brand credibility**, never as AI detection evasion or de-fingerprinting.
 - **Zero PBN Cross-Linking:** Never turn microsite portfolios into hidden link schemes; enforce disclosure and isolated GSC properties under real, verified owners ([`kirby-seo-telemetry`](../../kirby-seo-telemetry/SKILL.md) Module 9 §9.8 item 5 & [`kirby-seo-deployment`](../../kirby-seo-deployment/SKILL.md) Module 7 §7.3).
+- **Agent-KB Ground Truth:** `kb_get("dev.web.curated_video_directory")` — Curated YouTube directory 5-stage pipeline (Firecrawl Alexandria, CF Workers Cron, AgentShield, anti-doorway rollout, and 6-layer monetization with display-ad ban).
